@@ -1,11 +1,25 @@
-# Aspire agency V3
-Deploy as a NEW GitHub Pages repository: extract the ZIP and upload all files at the root. Do not overwrite/delete the original personal portfolio repository, which provides the video and founder image URLs.
+# Aspire — video editing website
 
-Client names, roles, contact information, media paths and metrics were extracted from https://github.com/aspireeditedtech-design/- (main: README.md, index.html, site-config.js). Full-time roles are not represented as agency contracts. London International has no confirmed logo; three clients have no supplied social link.
+Static website. No build step, no npm. Works on GitHub Pages as is.
 
-The original Aspire logo is embedded and provided unchanged. Client artwork uses the same external sources as the original portfolio; founder photo and videos reference raw GitHub assets. External binary media could not be downloaded or tested in this environment. If a source fails, images fall back to initials and video provides a source link. For a self-contained deployment, download the original assets, put them in the matching local folders and replace URLs in index.html CONFIG and founder photo src. Obtain permission to display client assets. The form opens WhatsApp with a prefilled message, not a server-side submission.
+## Deploy on GitHub Pages
+1. Unzip this file.
+2. Create a GitHub repository (or open your existing one).
+3. Upload **everything inside this folder** to the repository root: `index.html`, `favicon.png`, `.nojekyll`, `README.md` and the whole `media` folder. Don't upload the zip itself, and don't put an extra folder around `index.html`.
+   - Easiest way: on the repository page click **Add file → Upload files**, then drag in the contents of the folder. (`.nojekyll` is hidden on Mac; press Cmd+Shift+. in Finder to see it.)
+4. Go to **Settings → Pages**, set **Source: Deploy from a branch**, branch `main`, folder `/ (root)`, and save.
+5. Wait 1–2 minutes. Your site will be at `https://<your-username>.github.io/<repo-name>/`.
 
+## Custom domain (optional)
+To use your own domain, add a file named `CNAME` containing just the domain (for example `aspire.example.com`), then set the domain in **Settings → Pages** and point your DNS to GitHub.
 
-V4: dedicated featured YouTube section immediately after the hero; short-form cards use 9:16 on desktop and mobile. Other cards adapt to portrait thumbnails. Existing external media URLs retained.
+## Where to change things
+- Text, prices, FAQ, clients and video list: all in `index.html`.
+- Sample prices are in the `price` list near the bottom of `index.html` — set your real prices before going live.
+- Videos: `media/full` (full videos with sound), `media/prev` (silent hover previews), `media/img` (posters).
+- Podcast: `media/podcast` (highlight with sound, hover preview, thumbnail).
+- Client logos: `media/logos`. Your logo: `media/brand/logo-white.png`.
 
-V5: explicit 9:16 reel row first, followed by separate 16:9 landscape row; no wrapping on desktop or mobile. Filters hide empty groups. Featured video remains directly after hero.
+## Notes
+- The contact form opens WhatsApp with the message filled in; it doesn't need a server.
+- The largest file is about 12 MB, well under GitHub's 100 MB per-file limit.
