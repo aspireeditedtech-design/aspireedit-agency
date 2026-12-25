@@ -1,6 +1,13 @@
-# Aspire — video editing website
+# Aspire Edit Agency Website
+
+Public website codebase for **Aspire Edit and Marketing**, a video editing
+agency and training studio in Jharia, Dhanbad (opening 10 January 2027).
+
+Maintained by Md Irfan Raza ([@edit_aspire](https://www.instagram.com/edit_aspire)).
 
 Static website. No build step, no npm. Works on GitHub Pages as is.
+A free starting template for video editing students and small local
+businesses building their first website.
 
 ## Deploy on GitHub Pages
 1. Unzip this file.
@@ -23,3 +30,10 @@ To use your own domain, add a file named `CNAME` containing just the domain (for
 ## Notes
 - The contact form opens WhatsApp with the message filled in; it doesn't need a server.
 - The largest file is about 12 MB, well under GitHub's 100 MB per-file limit.
+
+## Contributing
+Students are welcome to open issues and pull requests. Please keep changes
+small, describe what you changed, and test on mobile widths before submitting.
+
+## License
+MIT — see [LICENSE](LICENSE).
